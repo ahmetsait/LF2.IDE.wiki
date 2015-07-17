@@ -6,4 +6,4 @@ The main purpose of this software is to help modding (via data changing techniqu
 
 This project is initially launched on one is one of the most widely known fan-site for LF2 ([LF Empire](lf-empire.de)) in [this](http://www.lf-empire.de/forum/showthread.php?tid=9064) forum thread.
 ***
-Reporting bugs from both [LF Empire Forum](http://www.lf-empire.de/forum/showthread.php?tid=9064) and github issue tracker is acceptable encouraged. Code contributions are welcome (though a part of me says it's never gonna happen) in case they don't break existing development process or fall aside of LF2.IDE idioms.
+Reporting bugs from both [LF Empire Forum](http://www.lf-empire.de/forum/showthread.php?tid=9064) and github issue tracker is acceptable and encouraged. Code contributions are welcome (though a part of me says it's never gonna happen) in case they don't break existing development process or fall aside of LF2.IDE idioms.
