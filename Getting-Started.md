@@ -16,7 +16,7 @@ Let's start some coding. Try writing a keyword, and than your mind will blow up 
 
 ![auto complete](http://i51.photobucket.com/albums/f358/NightmareX1337/2015-08-03%2001_21_23-_zpsewpsdiyn.png)
 
-Cool but what if you get annoyed? There is an option to disable that in Settings (it disables your annoyance(!)). There is not much magic in that, let's move on to other things.
+Cool but what if you get annoyed? There is an option to disable that in Settings (Trigger autocomplete automatically). There is not much magic in that, let's move on to other things.
 
 You have set your LF2 Path didn't you? then hover the mouse to tabs at edge (such as Design, Frame, Solution Explorer, Media Player, Shape...). Some of them has a visual box which displays the first sprite frame:
 
