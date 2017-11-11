@@ -2,7 +2,7 @@
 ### About
 LF2 IDE is a open-source software distributed under [The MIT License](https://raw.githubusercontent.com/NightmareX1337/LF2.IDE/master/LICENSE).
 
-The main purpose of this software is to help modding (via data changing techniques) of the game [LF2](lf2.net). LF2 has received significant recognition and popularity since its initial release. Being the most sophisticated fighter game ever built, LF2 is also extremely customizable with its data file architecture. Over the years, numerous modifications have been made, ranged from spriting, data changing to exe editing. A vast amount of related work, including comics, animations and novels, have been created by thousands of people from all over the world, creating a strong and truly amazing community.
+The main purpose of this software is to help modding (via data changing techniques) of the game [Little Fighter 2](http://lf2.net/). LF2 has received significant recognition and popularity since its initial release. Being the most sophisticated fighter game ever built, LF2 is also extremely customizable with its data file architecture. Over the years, numerous modifications have been made, ranged from spriting, data changing to exe editing. A vast amount of related work, including comics, animations and novels, have been created by thousands of people from all over the world, creating a strong and truly amazing community.
 
 This project is initially launched on one is one of the most widely known fan-site for LF2 ([LF Empire](lf-empire.de)) in [this](http://www.lf-empire.de/forum/showthread.php?tid=9064) forum thread.
 ***
